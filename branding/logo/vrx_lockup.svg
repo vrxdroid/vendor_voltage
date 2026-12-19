@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="512" viewBox="0 0 1400 512"><defs>
+  <linearGradient id="bolt" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFF06A"/><stop offset="1" stop-color="#FEC400"/>
+  </linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#B388FF"/><stop offset="1" stop-color="#6A1BFF"/>
+  </linearGradient>
+  <radialGradient id="flash"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs><rect width="1400" height="512" fill="#000000"/><path d="M122 96 L390 416" stroke="url(#bar)" stroke-width="52" stroke-linecap="round" fill="none" stroke-dasharray="417.4" stroke-dashoffset="0.0"/><clipPath id="strike"><rect x="0" y="0" width="512" height="470.0"/></clipPath><g clip-path="url(#strike)"><path d="M376 64 L226 274 L316 274 L136 448 L288 226 L198 226 Z" fill="none" stroke="#000" stroke-width="34" stroke-linejoin="round"/><path d="M376 64 L226 274 L316 274 L136 448 L288 226 L198 226 Z" fill="url(#bolt)" stroke="url(#bolt)" stroke-width="14" stroke-linejoin="round"/></g><path d="M8 8 L42 92 L76 8 M108 92 L108 8 L144 8 A23 23 0 0 1 144 54 L108 54 M136 54 L170 92 M202 8 L262 92 M262 8 L202 92" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="1.000" transform="translate(600.0,166.0) skewX(-10) scale(1.8000)"/></svg>

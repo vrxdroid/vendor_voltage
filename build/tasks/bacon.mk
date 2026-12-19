@@ -16,7 +16,7 @@
 # -----------------------------------------------------------------
 # VOLTAGE OTA update package
 
-VOLTAGE_TARGET_PACKAGE_STEM := $(PRODUCT_OUT)/voltage-$(VOLTAGE_VERSION_STEM)
+VOLTAGE_TARGET_PACKAGE_STEM := $(PRODUCT_OUT)/voltagerx-$(VOLTAGE_VERSION_STEM)
 
 SHA256 := prebuilts/build-tools/path/$(HOST_PREBUILT_TAG)/sha256sum
 
@@ -33,7 +33,7 @@ bacon: $(DEFAULT_GOAL) $(INTERNAL_OTA_PACKAGE_TARGET)
 	ln -f $(INTERNAL_OTA_PACKAGE_TARGET) $$pkg && \
 	$(SHA256) $$pkg | sed "s|$(PRODUCT_OUT)/||" > $$pkg.sha256sum && \
 	{ \
-		echo -e "\n${CL_BLD}${CL_GRN}[================= ${CL_YLW}⚡ VoltageOS Build Complete ⚡${CL_GRN} =================]${CL_RST}\n"; \
+		echo -e "\n${CL_BLD}${CL_GRN}[================= ${CL_YLW}⚡ VoltageRx Build Complete ⚡${CL_GRN} =================]${CL_RST}\n"; \
 		echo -e "${CL_BLD}${CL_GRN}▶ Device      :${CL_CYN} $(TARGET_DEVICE)${CL_RST}"; \
 		echo -e "${CL_BLD}${CL_GRN}▶ Output File :${CL_CYN} $$pkg${CL_RST}"; \
 		echo -e "${CL_BLD}${CL_GRN}▶ SHA256      :${CL_CYN} `cut -d' ' -f1 $$pkg.sha256sum`${CL_RST}"; \
@@ -48,7 +48,7 @@ bacon: $(DEFAULT_GOAL) $(INTERNAL_OTA_PACKAGE_TARGET)
 		echo -e "\n${CL_BLD}${CL_GRN}[===============================================================]${CL_RST}\n"; \
 	}
 
-VOLTAGE_FASTBOOT_PACKAGE_STEM := $(PRODUCT_OUT)/voltage-$(VOLTAGE_VERSION_STEM)
+VOLTAGE_FASTBOOT_PACKAGE_STEM := $(PRODUCT_OUT)/voltagerx-$(VOLTAGE_VERSION_STEM)
 
 .PHONY: fastbootpkg
 fastbootpkg: $(INTERNAL_UPDATE_PACKAGE_TARGET)

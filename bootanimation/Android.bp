@@ -9,6 +9,7 @@ prebuilt_media {
         "1280": "1280.zip",
         "1920": "1920.zip", 
         "2560": "2560.zip",
+        "720sq": "720sq.zip",
         default: "1920.zip",
     }),
     product_specific: true,
