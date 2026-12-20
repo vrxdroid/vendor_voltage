@@ -89,6 +89,30 @@ def scene(w, h, bar=1.0, bolt=1.0, glow=0.0, flash=0.0, word=1.0, fade=1.0):
     return svg(w, h, "".join(body), "#000000")
 
 
+def wallpaper(w, h):
+    """Default wallpaper: deep violet to black, soft violet and amber light, a faint mark."""
+    size = min(w, h) * 0.92
+    mx, my = (w - size) / 2, h * 0.60 - size / 2
+    k = size / 512
+    body = (
+        '<defs>'
+        '<linearGradient id="wbg" x1="0" y1="0" x2="0.35" y2="1">'
+        '<stop offset="0" stop-color="#170A36"/><stop offset="0.5" stop-color="#0A0616"/>'
+        '<stop offset="1" stop-color="#020104"/></linearGradient>'
+        f'<radialGradient id="wviolet"><stop offset="0" stop-color="{VIOLET_B}" stop-opacity="0.45"/>'
+        f'<stop offset="1" stop-color="{VIOLET_B}" stop-opacity="0"/></radialGradient>'
+        f'<radialGradient id="wamber"><stop offset="0" stop-color="{YELLOW_B}" stop-opacity="0.09"/>'
+        f'<stop offset="1" stop-color="{YELLOW_A}" stop-opacity="0"/></radialGradient>'
+        '<filter id="wsoft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter>'
+        '</defs>'
+        f'<rect width="{w}" height="{h}" fill="url(#wbg)"/>'
+        f'<ellipse cx="{w * 0.20:.1f}" cy="{h * 0.10:.1f}" rx="{w * 0.90:.1f}" ry="{h * 0.38:.1f}" fill="url(#wviolet)"/>'
+        f'<ellipse cx="{w * 0.50:.1f}" cy="{h * 0.62:.1f}" rx="{size * 0.75:.1f}" ry="{size * 0.75:.1f}" fill="url(#wamber)"/>'
+        f'<g opacity="0.13" filter="url(#wsoft)" transform="translate({mx:.1f},{my:.1f}) scale({k:.5f})">{mark(mono=VIOLET_A)}</g>'
+    )
+    return svg(w, h, body)
+
+
 def ease_out(t): return 1 - (1 - t) ** 3
 def ease_in_out(t): return 3 * t * t - 2 * t * t * t
 def span(t, a, b): return min(1.0, max(0.0, (t - a) / (b - a)))
@@ -135,6 +159,10 @@ if __name__ == "__main__":
         logos(out)
     elif cmd == "frames":
         frames(out, int(sys.argv[3]), int(sys.argv[4]))
+    elif cmd == "wallpaper":
+        os.makedirs(out, exist_ok=True)
+        w, h = int(sys.argv[3]), int(sys.argv[4])
+        open(os.path.join(out, f"wallpaper_{w}x{h}.svg"), "w").write(wallpaper(w, h))
     elif cmd == "splash":
         os.makedirs(out, exist_ok=True)
         w, h = int(sys.argv[3]), int(sys.argv[4])
