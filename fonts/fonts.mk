@@ -18,9 +18,9 @@ LOCAL_PATH := vendor/voltage/fonts
 include vendor/voltage/fonts/font_files.mk
 -include vendor/voltage/fonts/extra/extra.mk
 
-# Register custom fonts
+# Register custom fonts; RR's list (themes/rr/fonts) is merged in and installed in its place
 PRODUCT_PACKAGES += \
-    fonts_customization.xml
+    fonts_customization_rr.xml
 
 # Overlays for UI font styles
 PRODUCT_PACKAGES += \

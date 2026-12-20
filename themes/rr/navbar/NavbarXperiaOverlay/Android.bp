@@ -1,0 +1,20 @@
+//
+// SPDX-FileCopyrightText: The Resurrected Remix Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+runtime_resource_overlay {
+    name: "NavbarXperiaOverlay",
+    product_specific: true,
+    sdk_version: "current",
+    theme: "NavbarXperia",
+}
+
+runtime_resource_overlay {
+    name: "NavbarXperiaPixelLauncherOverlay",
+    product_specific: true,
+    sdk_version: "current",
+    theme: "NavbarXperiaPixelLauncher",
+    package_name: "com.android.system.navbar.xperia.pixel",
+    target_package_name: "com.google.android.apps.nexuslauncher",
+}

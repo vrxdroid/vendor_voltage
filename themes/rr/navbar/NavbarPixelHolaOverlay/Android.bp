@@ -1,0 +1,20 @@
+//
+// SPDX-FileCopyrightText: The Resurrected Remix Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+runtime_resource_overlay {
+    name: "NavbarPixelHolaOverlay",
+    product_specific: true,
+    sdk_version: "current",
+    theme: "NavbarPixelHola",
+}
+
+runtime_resource_overlay {
+    name: "NavbarPixelHolaPixelLauncherOverlay",
+    product_specific: true,
+    sdk_version: "current",
+    theme: "NavbarPixelHolaPixelLauncher",
+    package_name: "com.android.system.navbar.pixelhola.pixel",
+    target_package_name: "com.google.android.apps.nexuslauncher",
+}

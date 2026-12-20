@@ -1,0 +1,20 @@
+//
+// SPDX-FileCopyrightText: The Resurrected Remix Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+runtime_resource_overlay {
+    name: "NavbarPlumpyOverlay",
+    product_specific: true,
+    sdk_version: "current",
+    theme: "NavbarPlumpy",
+}
+
+runtime_resource_overlay {
+    name: "NavbarPlumpyPixelLauncherOverlay",
+    product_specific: true,
+    sdk_version: "current",
+    theme: "NavbarPlumpyPixelLauncher",
+    package_name: "com.android.system.navbar.plumpy.pixel",
+    target_package_name: "com.google.android.apps.nexuslauncher",
+}

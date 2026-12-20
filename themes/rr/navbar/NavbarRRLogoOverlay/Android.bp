@@ -1,0 +1,20 @@
+//
+// SPDX-FileCopyrightText: The Resurrected Remix Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+runtime_resource_overlay {
+    name: "NavbarRRLogoOverlay",
+    product_specific: true,
+    sdk_version: "current",
+    theme: "NavbarRRLogo",
+}
+
+runtime_resource_overlay {
+    name: "NavbarRRLogoPixelLauncherOverlay",
+    product_specific: true,
+    sdk_version: "current",
+    theme: "NavbarRRLogoPixelLauncher",
+    package_name: "com.resurrection.theme.navbar.rrlogo.pixel",
+    target_package_name: "com.google.android.apps.nexuslauncher",
+}

@@ -1,0 +1,20 @@
+//
+// SPDX-FileCopyrightText: The Resurrected Remix Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+runtime_resource_overlay {
+    name: "NavbarGradiconOverlay",
+    product_specific: true,
+    sdk_version: "current",
+    theme: "NavbarGradicon",
+}
+
+runtime_resource_overlay {
+    name: "NavbarGradiconPixelLauncherOverlay",
+    product_specific: true,
+    sdk_version: "current",
+    theme: "NavbarGradiconPixelLauncher",
+    package_name: "com.android.system.navbar.gradicon.pixel",
+    target_package_name: "com.google.android.apps.nexuslauncher",
+}

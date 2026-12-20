@@ -274,6 +274,9 @@ PRODUCT_PACKAGES += \
 # Fonts
 $(call inherit-product, vendor/voltage/fonts/fonts.mk)
 
+# Resurrected Remix themes for Remixer
+$(call inherit-product, vendor/voltage/themes/rr/themes_rr.mk)
+
 # Inherit SystemUI Clocks if they exist
 $(call inherit-product-if-exists, vendor/SystemUIClocks/vendor/vendor-vendor.mk)
 

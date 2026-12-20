@@ -3,8 +3,10 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
-prebuilt_etc {
-    name: "fonts_customization.xml",
-    src: "fonts_customization.xml",
-    product_specific: true,
+// Base font list; RR's families are appended to it and the result is
+// installed as fonts_customization.xml by fonts_customization_rr.xml
+// (themes/rr/fonts).
+filegroup {
+    name: "voltage_fonts_customization",
+    srcs: ["fonts_customization.xml"],
 }
